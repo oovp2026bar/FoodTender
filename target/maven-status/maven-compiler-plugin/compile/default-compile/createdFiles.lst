@@ -1,0 +1,15 @@
+com/foodtender/model/Category.class
+com/foodtender/model/Offer.class
+com/foodtender/model/User.class
+com/foodtender/model/TenderRequest.class
+com/foodtender/view/components/MessageBubble.class
+com/foodtender/service/TenderService.class
+com/foodtender/FoodTenderApplication.class
+com/foodtender/model/TenderStatus.class
+com/foodtender/model/Buyer.class
+module-info.class
+com/foodtender/model/Seller.class
+com/foodtender/service/DataProvider.class
+com/foodtender/controller/MainController.class
+com/foodtender/model/Product.class
+com/foodtender/view/components/OfferCard.class
